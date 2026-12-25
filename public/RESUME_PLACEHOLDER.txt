@@ -1,0 +1,8 @@
+RESUME PLACEHOLDER
+==================
+Place your original resume PDF in this `public/` directory and name it:
+  resume.pdf
+
+Full path: public/resume.pdf
+
+Once placed, the "Download Resume" button in the Hero section will automatically download it.
